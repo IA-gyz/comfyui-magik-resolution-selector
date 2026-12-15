@@ -30,7 +30,8 @@ import math
 
 # ---------------------------------------------------------------------------
 # Aspect-ratio presets: (label, ratio_width, ratio_height)
-# Ordered from widest landscape to tallest portrait; 15 presets in total.
+# Roughly ordered from widest landscape to tallest portrait (not strictly
+# sorted: 5:4 precedes 4:3, 1:2 precedes 9:16); 15 presets in total.
 # ---------------------------------------------------------------------------
 _ASPECT_RATIO_DEFS = [
     ("2.35:1 (Anamorphic Widescreen)", 2.35, 1.0),

@@ -179,7 +179,7 @@ asp                                 width  height  actual MP
 
 ## Installation
 
-**Option A — zip:** copy `magik-resolution-selector.zip` into `ComfyUI/custom_nodes/`
+**Option A — zip:** copy `comfyui-magik-resolution-selector.zip` into `ComfyUI/custom_nodes/`
 and extract it (or drag it onto ComfyUI Manager's "Install from file"), then restart.
 
 **Option B — folder:** copy the `magik-resolution-selector` folder itself into
@@ -197,6 +197,13 @@ The JS mirror of the resolution math is parity-tested against the README example
 
 ```
 node --test
+```
+
+The backend math and node contracts are pinned by a stdlib-only unittest suite
+(no ComfyUI import needed):
+
+```
+python -m unittest discover -s tests -v
 ```
 
 ## Usage tips
